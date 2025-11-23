@@ -1,0 +1,6 @@
+<?php
+// index.php
+// Redirección automática al login
+
+header("Location: views/login.php");
+exit();
